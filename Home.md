@@ -4,7 +4,7 @@
 This project implements a hardware-based digital audio workstation using Verilog HDL.
 
 ## Demo Video
-[YouTube Demo](https://youtu.be/XXXXXXXX)
+[YouTube Demo](https://youtube.com/shorts/ZQl6OciHbNk?feature=share)
 
 ## Navigation
 - [Problem Description](Problem-Description)
