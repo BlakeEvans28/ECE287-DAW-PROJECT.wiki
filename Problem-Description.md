@@ -1,0 +1,3 @@
+We designed a simplified digital audio workstation (DAW) for the DE1-SOC FPGA board, allowing users to assign four different drum sounds to a measure of eight beats. The user can adjust the tempo from 5 to 200 bpm in increments of 5 bpm and play their audio loop.
+
+The system integrates multiple hardware modules, capable of handling timing logic, reading from RAM, drawing the display for the VGA output, and the finite state machine for controlling the DAW itself.
