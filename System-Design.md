@@ -15,5 +15,6 @@ The system includes an eight-step sequencer controlled by a finite state machine
 The VGA logic draws the visual interface, including the beat indicators, selected drum tracks, and tempo information. It updates continuously using the system clock and highlights the current beat with a sweeping line that moves across the measure in sync with the selected BPM. This provides the user with a real-time visual representation of the loop.
 
 ** Top-Level Control Using an FSM
+
 A central finite state machine manages user interaction, playback control, mode transitions, and communication between modules. It determines when the system is idle, editing drum patterns, or actively playing back the loop.
 
