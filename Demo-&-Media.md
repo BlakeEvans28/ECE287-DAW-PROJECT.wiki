@@ -5,25 +5,25 @@ Here are YouTube links to quick demonstrations of each feature of the DAW
 This video shows how the main menu is navigated using the KEY[2] and KEY[1] buttons on the VGA while SW[1] is low.
 
 
-## [PLAYING HI-HATS] (https://youtu.be/KD2A3BMRF7A)
+## [PLAYING HI-HATS](https://youtu.be/KD2A3BMRF7A)
 
 This video shows how the user adds on/off selections on hi-hat for each beat.
 
 
-## [PLAYING KICK] (https://youtu.be/RSvVoIgKEHU)
+## [PLAYING KICK](https://youtu.be/RSvVoIgKEHU)
 
 This video shows how the user adds on/off selections on kick for each beat.
 
 
-## [PLAYING SNARE] (https://youtu.be/Yr03fNIx1UA)
+## [PLAYING SNARE](https://youtu.be/Yr03fNIx1UA)
 
 This video shows how the user adds on/off selections on snare for each beat.
 
-## [PLAYING CHIP] (https://youtu.be/4je4tbwDnRE)
+## [PLAYING CHIP](https://youtu.be/4je4tbwDnRE)
 
 This video shows how the user adds on/off selections on chip sound for each beat.
 
-## [ALL SOUNDS TOGETHER + TEMPO CHANGE] (https://youtu.be/WN-S88JuHBk)
+## [ALL SOUNDS TOGETHER + TEMPO CHANGE](https://youtu.be/WN-S88JuHBk)
 
 This video shows all sounds playing together synced to the play pause button (KEY[3]).
 It also shows how BPM impacts the speed of the beat sounds.
