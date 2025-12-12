@@ -10,6 +10,6 @@ This project implements a hardware-based digital audio workstation using Verilog
 - [Problem Description](Problem-Description)
 - [Background & Related Work](Background-&-Related-Work)
 - [System Design](System-Design)
-- [Media with Descriptions/Instructions](Demo-&-Media)
+- [Media with Descriptions/Instructions](Media-with-Instructions)
 - [Citations & Acknowledgements](Citations-&-Acknowledgements)
 - [Conclusion](Conclusion)
